@@ -1,6 +1,6 @@
 ## NextJS API---> Passing JWT Verification Identity from Proxy
 
-### heading...
+### Pass JWT Identity to API Route
 ![](https://imgur.com/T1VF7R4.png)
 
 ### proxy.ts
